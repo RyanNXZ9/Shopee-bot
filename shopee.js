@@ -4,7 +4,7 @@
 // 1. CONFIGURAÇÕES - Altere apenas os valores abaixo
 // =================================================================
 
-const SEU_ID_AFILIADO = "18336670074"; // <-- SEU ID DE AFILIADO DA SHOPEE
+const SEU_ID_AFILIADO = ""; // <-- SEU ID DE AFILIADO DA SHOPEE
 const SEU_SUB_ID = "wpp-bot"; // <-- Tag para rastrear cliques (opcional)
 
 // =================================================================
